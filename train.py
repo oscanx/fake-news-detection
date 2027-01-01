@@ -83,12 +83,12 @@ def train_model(df):
     pipeline = make_pipeline(
         DictVectorizer(sparse=False),
         RandomForestClassifier(
-            n_estimators=200,      # Replace with your best_params_
-            max_depth=20,          # Replace with your best_params_
-            min_samples_split=2,   # Replace with your best_params_
-            min_samples_leaf=1,    # Replace with your best_params_
-            max_features='sqrt',   # Replace with your best_params_
-            n_jobs=-1,             # Uses all CPU cores for faster training
+            n_estimators=500,      # best_params_500
+            max_depth=10,          # best_params_10
+            min_samples_split=2,   # best_params_2
+            min_samples_leaf=1,    # best_params_1
+            max_features='sqrt',   # best_params_sqrt
+            n_jobs=-1,             # for faster training n_job =-1
             random_state=42
         )
     )
