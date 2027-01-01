@@ -20,7 +20,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.datasets import fetch_openml
 from sklearn.ensemble import RandomForestClassifier
 
-get_ipython().run_line_magic('matplotlib', 'inline')
+# get_ipython().run_line_magic('matplotlib', 'inline')
 
 
 # In[14]:
